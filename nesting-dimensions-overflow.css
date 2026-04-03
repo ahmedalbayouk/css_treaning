@@ -1,0 +1,10 @@
+.child .title {
+    color: red;
+}
+.parent p ,
+ body .title{
+    color: green;
+}
+.parent > .title {
+    color: blue;
+}

@@ -1,0 +1,19 @@
+.grid {
+    display: grid;
+  background-color: #ddd;
+  padding: 20px;
+  width: 800px;
+  height: 400px;
+  margin: auto;
+  grid-template-columns: repeat(3,1fr);
+  grid-template-rows: 50px 1fr;
+  gap: 10px;
+  /* justify-items: center;
+  align-items: center; */
+}
+.grid div{
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

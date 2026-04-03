@@ -1,0 +1,20 @@
+div {
+    color: black;
+    text-shadow: 1px 0px 0px red, 2px 0px 0px blue, 3px 0px 0px purple;
+}
+
+p {
+    text-align: center;
+    text-indent: 1.6;
+}
+.one {
+    text-transform: uppercase;
+}
+.two {
+    text-transform: capitalize;
+}
+.three {
+    text-transform: lowercase;
+}
+
+

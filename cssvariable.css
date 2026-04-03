@@ -1,0 +1,15 @@
+:root {
+  --mainColor: #009688;
+  --mainPadding: 10px;
+}
+
+div{
+    background-color: white;
+    color: var(--mainColor , red);
+    border: 1px solid var(--mainColor,red);
+    width: 400px;
+    margin: 20px;
+    padding: var(--mainPadding, red);
+    font-weight: bold;
+
+}

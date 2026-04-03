@@ -1,0 +1,21 @@
+div{
+    width: fit-content;
+    height: fit-content;
+    color: white;
+    background-color: red;
+    background-size: cover;
+    padding: 5px;
+    margin: 10px;
+    overflow: hidden;
+
+}
+.title-four {
+    max-width:400px ;
+    height: 40px;
+    color: white;
+    background-color: red;
+    background-size: cover;
+    padding: 5px;
+    margin: 10px; 
+    overflow: hidden;
+}

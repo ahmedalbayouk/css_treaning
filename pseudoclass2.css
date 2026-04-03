@@ -1,0 +1,39 @@
+p {
+background-color: #eee;
+width: 400px;
+margin: 15px;
+height: 20px;
+text-align: center;
+padding-top: 5px;
+border-left: 5px solid blue;
+position: relative;
+left: 100px;
+}
+
+p::before {
+    content: attr(data-person);
+    font-weight: bold;
+    margin-right: 73px;
+    position: absolute;
+    left: -100px;
+    background-color: #eee;
+    width: 65px;
+}
+p::after {
+    content: "";
+    width: 0px;
+    height: 2px;
+    background-color: transparent;
+    position: absolute;
+    left: -20px;
+    top: 50%;
+    margin-top: -11px;
+    border-width: 10px;
+    border-style: solid;
+    border-color: transparent blue transparent transparent;
+}
+
+
+
+
+

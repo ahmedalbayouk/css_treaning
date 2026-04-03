@@ -1,0 +1,9 @@
+div{
+    background-color: #a29d9d;
+    width: 400px;
+    padding: 20px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+}

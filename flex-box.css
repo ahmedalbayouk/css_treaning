@@ -1,0 +1,18 @@
+
+ div{
+    background-color: #eee;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ff4e00;
+    font-size: 25px;
+    font-weight: bold;
+    border-right: 10px solid #ff4e00;
+    border-left: 10px solid blue;
+    margin: auto;
+
+  }
+  

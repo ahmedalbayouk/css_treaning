@@ -1,0 +1,27 @@
+body{
+    counter-reset: comment;
+}
+p {
+    counter-increment: comment;
+    background-color: #eee;
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+    border-right: 5px solid red;
+    position: relative;
+    left: 50px;
+}
+p::before {
+    
+    content: counter(comment);
+    width: 50px;
+    height: 100%;
+    background-color: red;
+    position: absolute;
+    top: 0px;
+    left: -50px;
+    text-align: center;
+    color: white;
+}
+
+

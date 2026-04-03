@@ -1,0 +1,67 @@
+
+
+/* القائمة الرئيسية */
+ul {
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #eee;
+  list-style: none;
+}
+
+/* إزالة القيم الافتراضية */
+ul, ol {
+  margin: 0;
+  padding: 0;
+}
+
+/* العناصر الرئيسية */
+.html,
+.css,
+.java-script {
+  background-color: #ddd;
+  margin-bottom: 20px;
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* القوائم الداخلية */
+.html ol,
+.css ol,
+.java-script ul {
+  margin-top: 10px;
+  padding-left: 0;
+}
+
+/* العناصر الداخلية */
+.html ol li,
+.css ol li,
+.java-script ul li {
+  background-color: white;
+  padding: 8px;
+  margin-bottom: 5px;
+  border: 1px solid #ccc;
+  font-weight: normal;
+}
+
+/* شكل الأرقام */
+.html ol {
+  list-style: decimal;
+  counter-reset: item;
+}
+
+
+.css ol {
+  list-style: upper-roman;
+}
+
+.java-script ul {
+  list-style: circle;
+  padding-left: 20px;
+}
+
+
+
+
+
+

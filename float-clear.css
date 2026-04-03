@@ -1,0 +1,66 @@
+body{
+    margin: 0;
+}
+.parent{
+    margin: 15px;
+    width: 800px;
+    background-color: #eee;
+}
+.one {
+    background-color: #ddd;
+    text-align: center;
+    font-weight: bold;
+}
+.one div{
+    float: left;
+    width: calc(800px /1);
+    background-color: #ddd;
+    margin: 5px;
+    padding: 1px;
+    border: 1px solid #ddd;
+    font-weight: bold;
+}
+
+.two{
+    text-align: center;
+}
+.two div{
+    width: calc(759px / 3);
+    float: left;
+    background-color: #ddd;
+    margin: 5px;
+    padding: 1px;
+    border: 1px solid #ddd;
+    font-weight: bold;
+}
+
+.three{
+    background-color: #ddd;
+    text-align: center;
+}
+.three div{
+    width: calc(772px / 2);
+    float: left;
+    background-color: #ddd;
+    margin: 5px;
+    padding: 1px;
+    border: 1px solid #ddd;
+    font-weight: bold;
+}
+
+.four{
+    background-color: #ddd;
+    text-align: center;    
+}
+.four div{
+    width: calc(745px / 4);
+    float: left;
+    background-color: #ddd;
+    margin: 5px;
+    padding: 1px;
+    border: 1px solid #ddd;
+    font-weight: bold;
+}
+.cLear {
+    clear: both;
+}

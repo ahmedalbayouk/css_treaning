@@ -1,0 +1,20 @@
+div{
+    background-color: #eee;
+    display: inline-block;
+    margin: 5px;
+    padding: 5px;
+}
+.shape1 {
+    border: 5px solid red;
+    outline: 5px solid black;
+}
+.shape2{
+    border: 5px solid;
+    border-color: green blue;
+    outline: 5px solid black;
+}
+.shape3{
+    border: 5px dashed;
+    border-color: red blue green yellow;
+    outline: 5px solid black;
+}
