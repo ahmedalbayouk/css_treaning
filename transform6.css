@@ -1,0 +1,33 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+div{
+    background-color: red;
+    width: 200px;
+    height: 200px;
+    position: relative;
+    color: white;
+    border-bottom: 5px solid black;
+}
+div::after{
+    content: "";
+    background-color: black;
+    position: absolute;
+    top: -35.5%;
+    right: 14%;
+    width: 70%;
+    height: 70%;
+    transform: rotate(45deg);
+    border-bottom: 3px solid white; 
+    border-right: 3px solid white;
+}
+div::before{
+    content: "AAMN";
+    position: relative;
+    font-size: 24px;
+    top: 175px;
+    right: 0;
+}
